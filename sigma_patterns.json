@@ -336,7 +336,6 @@
     " /altname:",
     " /c ",
     " /ca:",
-    " /change ",
     " /config' # https://pbs.twimg.com/media/FgydDAJWIAEio34?format=png&name=900x900",
     " /create ",
     " /d ",
@@ -1539,7 +1538,6 @@
     "/print/pipe/",
     "/privilege:none",
     "/process:none",
-    "/ru ",
     "/ru system ",
     "/sam:none",
     "/sc minute ",
@@ -5582,6 +5580,7 @@
     " -r ",
     " /Change ",
     " /TN ",
+    " /change ",
     " /create ",
     " /delete ",
     " /sc once ",
@@ -6379,6 +6378,7 @@
     "\\VC\\Tools\\MSVC\\",
     "\\VC\\bin\\",
     "\\VC_redist.x64.exe",
+    "\\VC_redist.x86.exe",
     "\\VISIO.exe",
     "\\VMwareXferlogs.exe",
     "\\VSTOInstaller.exe",
@@ -7320,7 +7320,7 @@
     "\\Exefile\\Shell\\Open\\Command\\(Default)",
     "\\Explorer Bars",
     "\\Explorer\\Browser Helper Objects",
-    "\\Explorer\\Browser Helper Objects\\{31D09BA0-12F5-4CCE-BE8A-2923E76605DA}\\",
+    "\\Explorer\\Browser Helper Objects\\{31D09BA0-12F5-4CCE-BE8A-2923E76605DA}' # HKLM\\SOFTWARE\\Microsoft\\Office\\16.0\\ClickToRunStore\\HKLM\\SOFTWARE\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Browser Helper Objects\\{31D09BA0-12F5-4CCE-BE8A-2923E76605DA}",
     "\\Explorer\\Browser Helper Objects\\{92EF2EAD-A7CE-4424-B0DB-499CF856608E}\\NoExplorer",
     "\\Explorer\\SharedTaskScheduler",
     "\\Explorer\\ShellExecuteHooks",
@@ -7889,11 +7889,11 @@
     "}\\python-"
   ],
   "_metadata": {
-    "generated_at": "2026-12-07 17:56:11 UTC",
+    "generated_at": "2026-12-14 23:57:22 UTC",
     "rules_processed": 1458,
     "rules_errored": 0,
-    "command_pattern_count": 5572,
-    "image_pattern_count": 1475,
+    "command_pattern_count": 5570,
+    "image_pattern_count": 1477,
     "registry_pattern_count": 836
   }
 }
